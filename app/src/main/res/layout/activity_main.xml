@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Vista.MainActivity">
+
+
+    <EditText
+        android:id="@+id/edtl1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Lado 1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/edtl2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Lado 2"
+        app:layout_constraintTop_toBottomOf="@id/edtl1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/edtl3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Lado 3"
+        app:layout_constraintTop_toBottomOf="@id/edtl2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnArea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Área"
+        app:layout_constraintTop_toBottomOf="@id/edtl3"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnPerimetro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Perímetro"
+        app:layout_constraintTop_toBottomOf="@id/edtl3"
+        app:layout_constraintStart_toEndOf="@id/btnArea" />
+
+    <Button
+        android:id="@+id/btnTipo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tipo"
+        app:layout_constraintTop_toBottomOf="@id/edtl3"
+        app:layout_constraintStart_toEndOf="@id/btnPerimetro" />
+
+    <TextView
+        android:id="@+id/txvRes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resultado"
+        app:layout_constraintTop_toBottomOf="@id/btnArea"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <EditText
+            android:id="@+id/edtLado1"
+            android:hint="Lado 1"
+            android:inputType="numberDecimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/edtLado2"
+            android:hint="Lado 2"
+            android:inputType="numberDecimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnCalcularRectangulo"
+            android:text="Calcular Área y Perímetro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:id="@+id/txvResultadoRectangulo"
+            android:text="Resultado aparecerá aquí"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
