@@ -44,6 +44,12 @@ class RectanguloActivity : AppCompatActivity(), ContracRectangulo.Vista {
                 showError("Por favor llena ambos campos.")
             }
         }
+        val btnVolver = findViewById<Button>(R.id.btnVolver)
+
+        btnVolver.setOnClickListener {
+            // Cierra esta pantalla y regresa al menú principal
+            finish()
+        }
     }
 
     // Implementación de la interfaz Vista

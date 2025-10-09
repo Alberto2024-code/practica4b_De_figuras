@@ -21,6 +21,7 @@ class MainActivity : AppCompatActivity(), ContracTriangulo.Vista {
 
 
 
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -35,6 +36,7 @@ class MainActivity : AppCompatActivity(), ContracTriangulo.Vista {
         val btnArea = findViewById<Button>(R.id.btnArea)
         val btnPerimetro = findViewById<Button>(R.id.btnPerimetro)
         val btnTipo = findViewById<Button>(R.id.btnTipo)
+
 
         txvRes = findViewById<TextView>(R.id.txvRes)
 
@@ -67,6 +69,14 @@ class MainActivity : AppCompatActivity(), ContracTriangulo.Vista {
             val l2=txtl2.text.toString().toFloat()
             val l3=txtl3.text.toString().toFloat()
             presentador.tipo(l1,l2,l3)
+        }
+
+
+        val btnVolver = findViewById<Button>(R.id.btnVolver)
+
+        btnVolver.setOnClickListener {
+            // Cierra esta pantalla y regresa al menú principal
+            finish()
         }
 
     }

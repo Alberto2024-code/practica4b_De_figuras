@@ -15,6 +15,7 @@ class CircuitoActivity : AppCompatActivity(), ContracCircuito.Vista {
     private lateinit var edtRes2: EditText
     private lateinit var btnCalcular: Button
     private lateinit var txtResultado: TextView
+    private lateinit var btnVolver: Button
 
     private lateinit var presentador: ContracCircuito.Presentador
 
@@ -43,6 +44,13 @@ class CircuitoActivity : AppCompatActivity(), ContracCircuito.Vista {
                 showError("Por favor llena ambos campos.")
             }
         }
+        val btnVolver = findViewById<Button>(R.id.btnVolver)
+
+        btnVolver.setOnClickListener {
+            // Cierra esta pantalla y regresa al menú principal
+            finish()
+        }
+
     }
 
     // Métodos de la interfaz Vista

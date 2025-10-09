@@ -24,68 +24,91 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
+
     <EditText
         android:id="@+id/edtl1"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="232dp"
+        android:layout_width="427dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="68dp"
         android:hint="Lado 1"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toBottomOf="@+id/imgTriangulo" />
 
     <EditText
         android:id="@+id/edtl2"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
         android:hint="Lado 2"
-        app:layout_constraintTop_toBottomOf="@id/edtl1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintTop_toBottomOf="@id/edtl1" />
 
     <EditText
         android:id="@+id/edtl3"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
         android:hint="Lado 3"
-        app:layout_constraintTop_toBottomOf="@id/edtl2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintTop_toBottomOf="@id/edtl2" />
 
     <Button
         android:id="@+id/btnArea"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
         android:text="Área"
-        app:layout_constraintTop_toBottomOf="@id/edtl3"
-        app:layout_constraintStart_toStartOf="parent" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edtl3" />
 
     <Button
         android:id="@+id/btnPerimetro"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="20dp"
         android:text="Perímetro"
-        app:layout_constraintTop_toBottomOf="@id/edtl3"
-        app:layout_constraintStart_toEndOf="@id/btnArea" />
+        app:layout_constraintStart_toEndOf="@id/btnArea"
+        app:layout_constraintTop_toBottomOf="@id/edtl3" />
 
     <Button
         android:id="@+id/btnTipo"
+        android:layout_width="88dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="20dp"
+        android:text="Tipo"
+        app:layout_constraintStart_toEndOf="@id/btnPerimetro"
+        app:layout_constraintTop_toBottomOf="@id/edtl3" />
+
+    <Button
+        android:id="@+id/btnVolver"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Tipo"
-        app:layout_constraintTop_toBottomOf="@id/edtl3"
-        app:layout_constraintStart_toEndOf="@id/btnPerimetro" />
+        android:text="Volver"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.006"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.832" />
 
     <TextView
         android:id="@+id/txvRes"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="72dp"
         android:text="Resultado"
-        app:layout_constraintTop_toBottomOf="@id/btnArea"
-        app:layout_constraintStart_toStartOf="parent" />
-
-
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnArea" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
